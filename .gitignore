@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# Generated analysis and reports may contain student writing or private data
+analysis_*.json
+reports/
+批改报告_*.docx
+批改报告_*.pdf
+*_gen.js
+
+# Local dependency folders
+node_modules/
+.venv/
+venv/
